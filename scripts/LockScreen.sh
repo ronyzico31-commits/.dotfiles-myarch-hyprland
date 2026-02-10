@@ -1,0 +1,5 @@
+#!/bin/bash
+
+CONFIG="$HOME/.config/hypr/hyprlock.conf"
+
+sleep 0.5s; hyprlock --config ${CONFIG} & disown
